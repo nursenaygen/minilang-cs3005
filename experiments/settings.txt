@@ -1,0 +1,6 @@
+CPU: Apple M1
+System: macOS-26.6.2-arm64-arm-64bit
+Machine: arm64
+Compiler: Apple clang version 17.0.0 (clang-1700.0.13.5)
+Build: cc -std=c11 -Wall -Wextra -O2 -o experiments/bench experiments/bench.c src/ast.c src/environment.c src/error.c src/interpreter.c src/lexer.c src/parser.c src/source.c src/token.c -lm
+Samples: 10
