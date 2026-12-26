@@ -1,30 +1,28 @@
-20
-10
-15
-Process 2025 is not debuggable. Due to security restrictions, leaks can only show or save contents of readonly memory of restricted processes.
-
-Process:         minilang [2025]
-Path:            /Users/USER/*/minilang
-Load Address:    0x104a88000
-Identifier:      minilang
-Version:         0
-Code Type:       ARM64
-Platform:        macOS
-Parent Process:  leaks [2024]
-Target Type:     live task
-
-Date/Time:       2026-12-26 14:48:54.005 +0300
-Launch Time:     2026-12-26 14:48:53.555 +0300
-OS Version:      macOS 26.6.2 (25G83)
-Report Version:  7
-Analysis Tool:   /usr/bin/leaks
-
-Physical footprint:         2449K
-Physical footprint (peak):  2449K
-Idle exit:                  untracked
-----
-
-leaks Report Version: 4.0, multi-line stacks
-Process 2025: 191 nodes malloced for 16 KB
-Process 2025: 0 leaks for 0 total leaked bytes.
-
+== examples/average.ml
+Process 2233: 0 leaks for 0 total leaked bytes.
+== examples/bad_char.ml
+Process 2236: 0 leaks for 0 total leaked bytes.
+== examples/calculator.ml
+Process 2239: 0 leaks for 0 total leaked bytes.
+== examples/factorial.ml
+Process 2242: 0 leaks for 0 total leaked bytes.
+== examples/fibonacci.ml
+Process 2245: 0 leaks for 0 total leaked bytes.
+== examples/grades.ml
+Process 2248: 0 leaks for 0 total leaked bytes.
+== examples/infinite_loop.ml
+Process 2251: 0 leaks for 0 total leaked bytes.
+== examples/missing_semicolon.ml
+Process 2254: 0 leaks for 0 total leaked bytes.
+== examples/pattern.ml
+Process 2257: 0 leaks for 0 total leaked bytes.
+== examples/runtime_error.ml
+Process 2260: 0 leaks for 0 total leaked bytes.
+== examples/scope.ml
+Process 2263: 0 leaks for 0 total leaked bytes.
+== examples/short_circuit.ml
+Process 2266: 0 leaks for 0 total leaked bytes.
+== examples/undeclared.ml
+Process 2269: 0 leaks for 0 total leaked bytes.
+== examples/no_such_file.ml
+Process 2272: 0 leaks for 0 total leaked bytes.
