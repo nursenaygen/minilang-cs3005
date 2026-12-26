@@ -1,2 +1,4 @@
 minilang
 .DS_Store
+experiments/bench
+experiments/programs/
