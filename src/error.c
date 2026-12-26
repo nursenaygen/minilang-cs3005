@@ -48,6 +48,10 @@ static void print_context(int line, int column)
         end++;
     }
 
+    if (end == start) {
+        return; /* nothing to show on an empty line */
+    }
+
     fprintf(stderr, "    %.*s\n    ", (int)(end - start), source_text + start);
     for (int i = 1; i < column; i++) {
         size_t position = start + (size_t)(i - 1);
